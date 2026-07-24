@@ -24,3 +24,8 @@ variable "secreto_actions" {
 }
 
 
+variable "description" {
+  type = string
+  default = ""
+  description = "Descripción del repositorio"
+}

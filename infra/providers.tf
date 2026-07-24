@@ -3,3 +3,7 @@ provider "github" {
   owner = "JOSHUETDAVID"
 
 }
+
+provider "aws" {
+  region = "us-east-1"
+}
